@@ -1,4 +1,4 @@
-package Tugas15.gajiPegawaiGUI.model;
+package com.mycompany.Main.model;
 
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;

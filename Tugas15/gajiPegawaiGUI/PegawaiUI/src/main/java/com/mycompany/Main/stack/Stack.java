@@ -1,6 +1,6 @@
-package Tugas15.gajiPegawaiGUI.stack;
+package com.mycompany.Main.stack;
 
-import Tugas15.gajiPegawaiGUI.model.Pegawai;
+import com.mycompany.Main.model.Pegawai;
 
 public class Stack {
     private Pegawai[] data;

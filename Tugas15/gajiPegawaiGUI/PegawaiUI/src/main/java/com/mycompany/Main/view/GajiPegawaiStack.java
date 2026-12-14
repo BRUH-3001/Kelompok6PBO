@@ -1,11 +1,11 @@
-package Tugas15.gajiPegawaiGUI.view;
+package com.mycompany.Main.view;
 
 import java.awt.*;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
-import Tugas15.gajiPegawaiGUI.model.Pegawai;
-import Tugas15.gajiPegawaiGUI.model.Waktu;
-import Tugas15.gajiPegawaiGUI.stack.StackPegawai;
+import com.mycompany.Main.model.Pegawai;
+import com.mycompany.Main.model.Waktu;
+import com.mycompany.Main.stack.StackPegawai;
 
 public class GajiPegawaiStack extends JFrame {
     private StackPegawai stackPegawai;

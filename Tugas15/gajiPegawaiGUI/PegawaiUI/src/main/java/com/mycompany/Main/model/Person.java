@@ -1,4 +1,4 @@
-package Tugas15.gajiPegawaiGUI.model;
+package com.mycompany.Main.model;
 
 public class Person {
     protected String nama;

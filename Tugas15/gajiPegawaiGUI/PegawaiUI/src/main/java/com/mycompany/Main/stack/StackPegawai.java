@@ -1,8 +1,8 @@
-package Tugas15.gajiPegawaiGUI.stack;
+package com.mycompany.Main.stack;
 
-import Tugas15.gajiPegawaiGUI.model.Pegawai;
+import com.mycompany.Main.model.Pegawai;
 import javax.swing.table.DefaultTableModel;
-import Tugas15.gajiPegawaiGUI.model.Waktu;
+import com.mycompany.Main.model.Waktu;
 
 public class StackPegawai extends Stack {
     public StackPegawai(int kapasitas) {

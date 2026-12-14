@@ -1,4 +1,4 @@
-package Tugas15.gajiPegawaiGUI.model;
+package com.mycompany.Main.model;
 
 public class Waktu {
     private int jam;
