@@ -7,6 +7,8 @@ Tanggal Dibuat : 13 Desember 2026
 Deskripsi      : Class waktu (jam, menit, detik) untuk modul parkir GUI.
 */
 
+package com.mycompany.Model;
+
 public class Waktu {
     private final int jam, menit, detik;
 

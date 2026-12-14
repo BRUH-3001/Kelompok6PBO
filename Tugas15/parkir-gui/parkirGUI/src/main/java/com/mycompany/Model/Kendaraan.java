@@ -8,6 +8,7 @@ Deskripsi      : Class abstrak kendaraan parkir. Tarif dasar ditentukan class tu
                  (Mobil, Truk, Motor), perhitungan biaya dilakukan di sini.
 */
 
+package com.mycompany.Model;
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
 

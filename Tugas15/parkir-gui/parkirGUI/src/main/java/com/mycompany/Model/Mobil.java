@@ -7,6 +7,8 @@ Tanggal Dibuat : 13 Desember 2026
 Deskripsi      : Class turunan Kendaraan untuk mobil.
 */
 
+package com.mycompany.Model;
+
 public class Mobil extends Kendaraan {
     public static final int TARIF_UMUM = 3000;
 

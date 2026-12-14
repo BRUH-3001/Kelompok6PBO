@@ -8,6 +8,8 @@ Deskripsi      : Array of Object untuk menyimpan data kendaraan parkir beserta
                  ringkasan laporannya (jumlah, total, rata-rata, tertinggi, terendah).
 */
 
+package com.mycompany.Model;
+
 public class ArrayKendaraan {
     private final Kendaraan[] data;
     private int jumlah;

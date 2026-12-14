@@ -7,6 +7,8 @@ Tanggal Dibuat : 13 Desember 2026
 Deskripsi      : Class turunan Kendaraan untuk truk (hanya boleh parkir di luar gedung).
 */
 
+package com.mycompany.Model;
+
 public class Truk extends Kendaraan {
     public static final int TARIF_UMUM = 5000;
 

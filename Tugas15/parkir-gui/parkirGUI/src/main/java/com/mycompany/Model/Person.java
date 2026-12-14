@@ -7,6 +7,8 @@ Tanggal Dibuat : 13 Desember 2026
 Deskripsi      : Class pemilik kendaraan yang memiliki identitas (nama dan alamat).
 */
 
+package com.mycompany.Model;
+
 public class Person {
     private final String nama;
     private final String alamat;
