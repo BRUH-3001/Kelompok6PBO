@@ -24,7 +24,7 @@ public class MainUI extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(MainUI.class.getName());
     private DefaultTableModel tableModel;
-    private static final int KOLOM_GAJI = 8;
+    private static final int KOLOM_GAJI = 9;
 
     /**
      * Creates new form MainUI
@@ -37,7 +37,7 @@ public class MainUI extends javax.swing.JFrame {
     public void initTable() {
         tableModel = new DefaultTableModel (
                 new Object[][]{},
-                new String [] {"No", "Nama", "NIP", "Alamat", "Jam Bekerja", "Jam Keluar", "Lama Bekerja", "Golongan", "Gaji"}
+                new String [] {"No", "Nama", "NIP", "Alamat", "Jam Bekerja", "Jam Keluar", "Lama Lembur", "Lama Bekerja", "Golongan", "Gaji", "Keterangan"}
         ) {
             @Override
             public boolean isCellEditable(int row, int column) {
@@ -119,13 +119,13 @@ public class MainUI extends javax.swing.JFrame {
 
         isiTabel.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
-                {null, null, null, null, null, null, null, null, null},
-                {null, null, null, null, null, null, null, null, null},
-                {null, null, null, null, null, null, null, null, null},
-                {null, null, null, null, null, null, null, null, null}
+                {null, null, null, null, null, null, null, null, null, null, null},
+                {null, null, null, null, null, null, null, null, null, null, null},
+                {null, null, null, null, null, null, null, null, null, null, null},
+                {null, null, null, null, null, null, null, null, null, null, null}
             },
             new String [] {
-                "No", "Nama", "NIP", "Alamat", "Jam Masuk", "Jam Keluar", "Lama Bekerja", "Golongan", "Gaji Total"
+                "No", "Nama", "NIP", "Alamat", "Jam Masuk", "Jam Keluar", "Lama Lembur", "Lama Bekerja", "Golongan", "Gaji Total", "Keterangan"
             }
         ));
         jScrollPane1.setViewportView(isiTabel);
@@ -222,7 +222,7 @@ public class MainUI extends javax.swing.JFrame {
                                 .addGap(114, 114, 114))))
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addContainerGap())
+                        .addContainerGap(150, Short.MAX_VALUE))
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(addButton)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
@@ -237,9 +237,9 @@ public class MainUI extends javax.swing.JFrame {
                         .addComponent(sortBox, javax.swing.GroupLayout.PREFERRED_SIZE, 79, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(90, 90, 90))))
             .addGroup(layout.createSequentialGroup()
-                .addGap(46, 46, 46)
+                .addGap(48, 48, 48)
                 .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 998, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(101, Short.MAX_VALUE))
+                .addGap(0, 0, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -276,9 +276,7 @@ public class MainUI extends javax.swing.JFrame {
                             .addComponent(deleteButton)
                             .addComponent(sortBox, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(sortLabel))
-                        .addGap(27, 27, 27)
-                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 260, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(27, 27, 27))
+                        .addGap(26, 26, 26))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(29, 29, 29)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
@@ -286,7 +284,9 @@ public class MainUI extends javax.swing.JFrame {
                             .addComponent(rataLabel))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(rataButton)
-                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 260, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(28, 28, 28))
         );
 
         pack();
@@ -361,9 +361,11 @@ public class MainUI extends javax.swing.JFrame {
                 p.getAlamat().toString(),
                 jMasukField.getText().trim(),
                 jKeluarField.getText().trim(),
+                p.getLamaLembur().formatLembur(),
                 p.getLamaKerja().formatWaktu(),
                 p.getGol(),
-                "Rp " + Pegawai.formatRupiah(p.getTotalGaji())   
+                "Rp " + Pegawai.formatRupiah(p.getTotalGaji()),
+                p.getStatusPeringatan()
            });
             
         } catch (NumberFormatException e) {
