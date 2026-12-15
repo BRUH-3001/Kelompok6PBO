@@ -140,7 +140,7 @@ public class MainUI extends javax.swing.JFrame {
 
         jKeluarField.addActionListener(this::jKeluarFieldActionPerformed);
 
-        golBox.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "-", "1", "2", "3" }));
+        golBox.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "-", "1", "2", "3", "4" }));
 
         golLabel.setText("Golongan:");
 
